@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#160d18"><meta name="description" content="A little birthday universe made with love for Subi and Vishwa."><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Subi & Vishwa — Our Little Forever</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div class="grain"></div><div id="hearts" class="hearts"></div>
+<main>
+<section id="gate" class="screen gate">
+ <div class="moon">♡</div><p class="kicker">A PRIVATE LITTLE UNIVERSE</p>
+ <h1>Something lovely<br><i>is waiting for you.</i></h1>
+ <p class="muted">A tiny world made for Subi & Vishwa</p>
+ <div class="pin-dots" id="dots"><b></b><b></b><b></b><b></b></div>
+ <div class="pad">
+  <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+  <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+  <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+  <button data-key="clear" class="soft">CLEAR</button><button data-key="0">0</button><button data-key="back" class="soft">⌫</button>
+ </div><p id="gateHint" class="hint">Enter the secret 4-digit code · Hint: 1234</p>
+</section>
+
+<section id="intro" class="screen intro hidden">
+ <div class="intro-orb"></div><p class="kicker">A STORY IN LITTLE MOMENTS</p>
+ <div class="intro-heart" aria-hidden="true">♡</div>
+ <h1>Subi <i>&</i> Vishwa</h1><p class="lead">Some people make the world feel softer.</p>
+ <button class="btn" id="openGift">Open your little surprise <span>↗</span></button>
+ <p class="micro">MADE WITH A LITTLE EXTRA LOVE</p>
+</section>
+
+<section id="gift" class="screen gift hidden">
+ <p class="kicker">JUST FOR YOU</p><h2>A little something<br><i>from the heart.</i></h2>
+ <button class="giftbox" id="giftBtn" aria-label="Open surprise gift"><span class="gift-ribbon"></span><span class="gift-bow">♡</span></button>
+ <p class="muted" id="giftHint">Tap the gift to open it</p>
+ <button class="text-btn hidden" id="continueStory">Continue our story ↓</button>
+</section>
+
+<section id="story" class="section hidden">
+ <div class="section-top"><p class="kicker">CHAPTER ONE</p><h2>Little moments,<br><i>big feelings.</i></h2><p class="muted">Every lovely story is made of tiny memories.</p></div>
+ <div class="timeline">
+  <article class="memory"><span class="memory-no">01</span><div class="polaroid"><img src="photos/photo1.jpg" alt="Memory one" onerror="this.src='https://placehold.co/700x850/563647/f9e9e9?text=Add+photo1.jpg'"></div><div><h3>The beginning</h3><p>Every story has a first page. This one is ours.</p></div></article>
+  <article class="memory reverse"><span class="memory-no">02</span><div class="polaroid"><img src="photos/photo2.jpg" alt="Memory two" onerror="this.src='https://placehold.co/700x850/765064/f9e9e9?text=Add+photo2.jpg'"></div><div><h3>Favourite memories</h3><p>The little things become the biggest treasures.</p></div></article>
+  <article class="memory"><span class="memory-no">03</span><div class="polaroid"><img src="photos/photo3.jpg" alt="Memory three" onerror="this.src='https://placehold.co/700x850/493246/f9e9e9?text=Add+photo3.jpg'"></div><div><h3>Our kind of magic</h3><p>A collection of moments worth keeping close.</p></div></article>
+ </div>
+ <div class="center"><button class="btn" id="toGallery">Turn the page ↓</button></div>
+</section>
+
+<section id="gallery" class="section hidden">
+ <div class="section-top"><p class="kicker">CHAPTER TWO</p><h2>Our little<br><i>photo diary.</i></h2><p class="muted">Tap a photo to see it a little closer.</p></div>
+ <div class="photo-grid">
+  <img src="photos/photo1.jpg" alt="Subi and Vishwa memory 1" loading="lazy">
+  <img src="photos/photo2.jpg" alt="Subi and Vishwa memory 2" loading="lazy">
+  <img src="photos/photo3.jpg" alt="Subi and Vishwa memory 3" loading="lazy">
+  <img src="photos/photo4.jpg" alt="Subi and Vishwa memory 4" loading="lazy">
+  <img src="photos/photo5.jpg" alt="Subi and Vishwa memory 5" loading="lazy">
+  <img src="photos/photo6.jpg" alt="Subi and Vishwa memory 6" loading="lazy">
+  <img src="photos/photo7.jpg" alt="Subi and Vishwa memory 7" loading="lazy">
+ </div>
+ <div class="center"><button class="btn" id="toLetter">Read a little note ♡</button></div>
+</section>
+
+<div id="letter" class="letter-section" aria-label="A note from the heart">
+ <div class="letter">
+  <p class="kicker">A NOTE FROM THE HEART</p><div class="letter-heart" aria-hidden="true">♡</div>
+  <h2 data-reveal>To My Most Special Person, Vishwa</h2>
+  <p data-reveal>Indha letter ah nee padikkumbodhu un face la oru smile varanum nu dhaan aasai.</p>
+  <p data-reveal>Unkitta sollanum nu neraya feelings irukku. Aana direct-ah solla mudiyadha sila vishayangalai indha letter moolama solla ninaikkiren.</p>
+  <p data-reveal>Namma pesina conversations, namma share pannina memories, namma siricha moments ellame enaku romba special.</p>
+  <p data-reveal>Life eppovum same-ah irukkaadhu. Neraya changes varalaam, busy days varalaam, misunderstandings kooda varalaam. Aana oruthar mela irukkura respect, care, understanding idhellam eppovum important.</p>
+  <p data-reveal>Un dreams ellam achieve pannanum. Nee happy-ah irukkanum. Un life la nalla things neraya nadakkanum.</p>
+  <div class="letter-divider" data-reveal>♡</div>
+  <p data-reveal>Unakku theriyuma? Un happiness ah paakuradhu kooda enaku oru happiness dhaan.</p>
+  <p data-reveal>Indha letter la irukkura ovvoru word um unakaga dhaan.</p>
+  <p data-reveal>You are and will always be a beautiful part of my memories.</p>
+  <p class="signature" data-reveal>Yours lovingly, payasam</p>
+ </div>
+ <div class="center"><button class="btn" id="toMusic">Play our song ♪</button></div>
+</div>
+
+<section id="music" class="screen music hidden">
+ <p class="kicker">CHAPTER THREE · THE SOUNDTRACK</p><h2>Our little<br><i>love song.</i></h2>
+ <div class="cassette" aria-hidden="true"><div class="reel"></div><div class="cassette-label">SUBI ♥ VISHWA<br><small>OUR LITTLE FOREVER</small></div><div class="reel"></div></div>
+ <div class="audio-card">
+  <p class="kicker">A SONG JUST FOR YOU</p>
+  <p class="audio-caption">A little melody to keep close ♡</p>
+  <audio id="birthdayAudio" preload="metadata" playsinline src="audio/our-song.mp3"></audio>
+  <button class="btn play-btn" id="playPause" type="button" aria-label="Play song">▶ Play our song</button>
+  <p class="tiny" id="audioStatus" aria-live="polite">Tap play to listen ♡</p>
+ </div>
+ <button class="btn" id="toFinal">One last surprise ✨</button>
+</section>
+
+<section id="final" class="screen final hidden">
+ <div class="final-star">✦</div>
+ <p class="final-kicker">MADE WITH ALL MY LOVE</p>
+ <h1 class="birthday-ending">Happy Birthday<br><i>mayiluuuu</i></h1>
+ <p class="final-love">love you mama💗💋🧿</p>
+ <div class="final-names">SUBI <span>♡</span> VISHWA</div>
+ <button class="btn" id="again">Read our story again ↺</button>
+ <p class="micro">ENDLESS LITTLE MOMENTS · ♡</p>
+</section>
+</main>
+<div id="lightbox" class="lightbox hidden"><button id="closeLightbox">×</button><img id="lightboxImg" alt="Selected memory"></div>
+<script src="script.js"></script>
+</body></html>
